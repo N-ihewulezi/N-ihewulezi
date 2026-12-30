@@ -1,36 +1,33 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=N-ihewulezi.N-ihewulezi">
+# Nkechi Ihewulezi
 
-<h1 align="left">Hello there 👋</h1>
+**Data Analyst | Business Intelligence | Data Automation**
 
-###
+I work with business and operational data to answer practical questions, improve reporting and support better decisions. My experience spans customer operations, data analysis and process improvement, with hands-on projects in SQL, Python, Power BI and data workflow automation.
 
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=I'm%20Nkechi%20Ihewulezi....%3BNice%20to%20meet%20you!&center=true&size=30">
-  </a>
-</h1>
+**[View my portfolio website](https://n-ihewulezi.github.io/)**
 
-**`Data Analyst | Turning Data into Business Insights`**
+## Selected Projects
 
+| Project | Focus | Tools |
+|---|---|---|
+| [PHED Monthly Energy-Cap Automation](https://github.com/N-ihewulezi/phed-energy-cap-automation) | Document extraction, feeder mapping, validation and regional reporting automation | Google Apps Script, Google Sheets, Google Drive, OCR |
+| [AdventureWorks Retail Analysis](https://github.com/N-ihewulezi/AdventureWorks-Retail-Analysis) | Retail sales, profitability and customer analysis | SQL Server, Excel, Power Query, Power BI, DAX |
+| [Climate Change Twitter Analysis](https://github.com/N-ihewulezi/climate-change-twitter-analysis) | Large-scale sentiment, topic and regional analysis | PostgreSQL, SQL, Power BI |
+| [RetailCo Data Engineering Pipeline](https://github.com/N-ihewulezi/retailco-pipeline) | Team project covering extraction, incremental loading, modelling and orchestration | Python, PostgreSQL, dlt, dbt, Airflow, Docker |
+| [Blockchain Transaction Network Analysis](https://github.com/N-ihewulezi/Blockchain-Fraud-Analysis) | Graph structure and transaction-pattern analysis | Python, NetworkX, Plotly |
+| [SmartNaira Expense Tracker](https://github.com/N-ihewulezi/SmartNaira) | Expense tracking, rule-based categorisation and spending summaries | Python, Streamlit, Pandas, Plotly |
 
+## Tools and Skills
 
-I build data platforms, dashboards, and analytics solutions that turn raw data into actionable business insights. My work spans SQL, Python, PostgreSQL, dbt, Airflow, and Power BI, with a focus on modern data engineering and business intelligence.
-I act as a translator between complex technical environments and non-technical stakeholders to drive revenue and efficiency.
-<h3 align="center">🛠️ Languages & Tools</h3>
+- **Analysis:** SQL, Python, Excel, Pandas
+- **Business Intelligence:** Power BI, DAX, Power Query
+- **Data Platforms:** PostgreSQL, SQL Server
+- **Data Engineering:** dbt, dlt, Apache Airflow, Docker
+- **Other:** Data quality, reporting, workflow automation, graph analytics
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="25"/> PostgreSQL &nbsp; • &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="25"/> Python &nbsp; • &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="25"/> Git &nbsp; • &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="25"/> VS Code &nbsp; • &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="25"/> Jupyter &nbsp; • &nbsp;
-  <img src="https://raw.githubusercontent.com/N-ihewulezi/N-ihewulezi/main/assets/excel.svg" height="25"/> Excel &nbsp; • &nbsp;
-  <img src="https://raw.githubusercontent.com/N-ihewulezi/N-ihewulezi/main/assets/power-bi.svg" height="25"/> Power BI &nbsp; • &nbsp;
-  <img src="https://raw.githubusercontent.com/N-ihewulezi/N-ihewulezi/main/assets/microsoft-sql-server.svg" height="30"/> SQL Server
-</p>
+## Connect
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=N-ihewulezi&theme=react-dark&bg_color=20232a&hide_border=true" width="100%"/>
-</p>
-
-<hr>
+- [Portfolio](https://n-ihewulezi.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/nkechi-ihewulezi/)
+- [GitHub](https://github.com/N-ihewulezi)
 
